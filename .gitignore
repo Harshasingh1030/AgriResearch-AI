@@ -1,0 +1,45 @@
+# Local credentials and private configuration
+.env
+.env.*
+*.env
+!/.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# Python environments and generated files
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+*.log
+
+# Private sources, indexes, snapshots and historical research
+/knowledge_base/
+/storage/
+/evaluation/
+/experiments/
+/docs/FINAL_REPORT.html
+/docs/DEVELOPMENT_LOG.md
+*.sqlite3*
+*.zip
+
+# Local editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

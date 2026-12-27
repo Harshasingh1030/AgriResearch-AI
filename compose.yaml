@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8504:8501"
+    env_file:
+      - path: .env
+        required: false
+        format: raw
+    volumes:
+      - models:/home/agri/models
+      - index:/app/storage
+      - ./knowledge_base:/app/knowledge_base:ro
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+volumes:
+  models:
+  index:
