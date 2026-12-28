@@ -32,6 +32,7 @@ outcomes.
 │   ├── test_rag.py
 │   └── test_workflow.py
 ├── docs/LEARNING_NOTES.md
+├── docs/DOCKER.md
 ├── .streamlit/config.toml
 ├── .env.example
 ├── .gitignore
